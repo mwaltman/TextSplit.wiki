@@ -19,4 +19,4 @@ If syncing is enabled, TextSplit will automatically attempt to sync both files o
 
 ### Txt file location error
 
-If syncing is enabled and the tst file is opened, TextSplit will first check whether the synced txt file still exists at the path that is given in the sync settings. If this is not the case, then a 'Txt file location error' will pop up and syncing will automatically be disabled.
+If syncing is enabled and the tst file is opened, TextSplit will first check whether the synced txt file still exists at the path that is given in the sync settings. If this is not the case, then a 'Txt file location error' dialog will pop up and syncing will automatically be disabled.
