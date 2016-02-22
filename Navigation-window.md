@@ -9,7 +9,7 @@ The navigation window is the main window that is used to control what happens in
 1. **Current window**:
 2. **Create/remove slide controls**:
 3. **Slide navigation controls**:
-4. **Other controls**:
+4. **Miscellaneous controls**:
 5. **Sync controls**:
 
 ### Tips
