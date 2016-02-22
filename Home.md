@@ -1,24 +1,24 @@
-# Welcome to the TextSplit wiki!
+## Welcome to the TextSplit wiki!
 
-# Contents
+### Contents
 
-## General
+#### General:
 - Navigation window
 - Display window
 - Tst file type
 - Multiple display windows
 - Hotkey settings
 
-## Display
+#### Display:
 - Layout settings
 - Themes
 
-## Importing
+#### Importing:
 - Import from txt file
 
-## Exporting
+#### Exporting:
 - Export to txt file
 
-## Syncing
+#### Syncing:
 - Introduction
 - Sync settings
