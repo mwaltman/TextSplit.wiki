@@ -13,7 +13,7 @@
 - Layout settings
 - Themes
 
-#### Import/Export:
+#### Importing and Exporting:
 - Importing overview
 - Exporting overview
 
