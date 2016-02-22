@@ -14,8 +14,8 @@
 - Themes
 
 #### Import/Export:
-- Import from txt file
-- Export to txt file
+- Importing overview
+- Exporting overview
 
 #### Syncing:
 - Introduction
