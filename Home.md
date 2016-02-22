@@ -18,5 +18,5 @@
 - [Exporting overview](https://github.com/mwaltman/TextSplit/wiki/Exporting)
 
 #### Syncing:
-- [Introduction](https://github.com/mwaltman/TextSplit/wiki/Syncing-introduction)
+- [Syncing overview](https://github.com/mwaltman/TextSplit/wiki/Syncing)
 - [Sync settings](https://github.com/mwaltman/TextSplit/wiki/Settings:-Syncing)
