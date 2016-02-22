@@ -9,7 +9,7 @@ This wiki provides an overview of the functionalities of TextSplit and can be us
 ### Contents
 
 #### General:
-- [First time user guide](https://github.com/mwaltman/TextSplit/wiki/First-time-user-guide)
+- [Setting up TextSplit](https://github.com/mwaltman/TextSplit/wiki/Setup-guide)
 - [Navigation window](https://github.com/mwaltman/TextSplit/wiki/Navigation-window)
 - [Display window](https://github.com/mwaltman/TextSplit/wiki/Display-window)
 - [Tst file type](https://github.com/mwaltman/TextSplit/wiki/Tst-file-type)
