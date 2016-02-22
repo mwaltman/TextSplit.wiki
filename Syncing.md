@@ -6,7 +6,7 @@ If edits to either files must show up in the other file, then syncing should be 
 
 ### How to use syncing
 
-First go to Edit -> Sync Settings..., then enable 'Sync with txt file' and configure the sync settings. See [Sync settings](https://github.com/mwaltman/TextSplit/wiki/Settings:-Syncing) for more information.
+First go to `Edit | Sync Settings...`, then enable 'Sync with txt file' and configure the sync settings. See [Sync settings](https://github.com/mwaltman/TextSplit/wiki/Settings:-Syncing) for more information.
 
 After syncing is enabled, the Sync controls on the navigation window are also enabled. From here you have access to two buttons. **Sync tst** on the left will overwrite the contents of the tst file with that of the synced txt file. **Sync txt** on the right, on the other hand, will overwrite the contents of the synced txt file with that of the tst file. Note that overwriting cannot be undone, so in both cases a message box will pop up asking whether you really want to overwrite the file.
 
