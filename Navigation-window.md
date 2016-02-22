@@ -5,5 +5,5 @@
 1. **Current window**:
 2. **Create/remove slide controls**:
 3. **Slide navigation controls**:
-4. **Miscellaneous controls**:
+4. **Other controls**:
 5. **Sync controls**:
