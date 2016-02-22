@@ -4,6 +4,6 @@ Exporting the tst file is useful if you want to display your notes on a program 
 
 ### Export to txt file
 
-To export to a txt file, go to `File | Export to txt file...`. You will see the export options window as shown below.
+To export to a txt file, go to `File | Export to txt file...`. You will see the export options dialog as shown below.
 
-[EXPORT OPTIONS WINDOW]
+[EXPORT OPTIONS DIALOG]
