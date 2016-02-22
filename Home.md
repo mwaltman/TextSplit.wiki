@@ -3,7 +3,7 @@
 ### Contents
 
 #### General:
-- Navigation window
+- [[Navigation window|http://www.github.com/mwaltman/TextSplit/wiki/Navigation-window]]
 - Display window
 - Tst file type
 - Multiple display windows
