@@ -1,4 +1,4 @@
-## Navigation window
+# Navigation window
 
 The navigation window is the main window.
 
