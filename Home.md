@@ -13,7 +13,6 @@ This wiki provides an overview of the functionalities of TextSplit and can be us
 - [Navigation window](https://github.com/mwaltman/TextSplit/wiki/Navigation-window)
 - [Display window](https://github.com/mwaltman/TextSplit/wiki/Display-window)
 - [Tst file type](https://github.com/mwaltman/TextSplit/wiki/Tst-file-type)
-- [Multiple display windows](https://github.com/mwaltman/TextSplit/wiki/Multiple-display-windows)
 - [Hotkey settings](https://github.com/mwaltman/TextSplit/wiki/Settings:-Hotkeys)
 
 #### Display:
