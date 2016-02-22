@@ -13,10 +13,8 @@
 - Layout settings
 - Themes
 
-#### Importing:
+#### Import/Export:
 - Import from txt file
-
-#### Exporting:
 - Export to txt file
 
 #### Syncing:
