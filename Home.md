@@ -1,4 +1,4 @@
-## Welcome to the TextSplit wiki!
+# Welcome to the TextSplit wiki!
 
 ### Contents
 
