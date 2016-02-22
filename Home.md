@@ -14,9 +14,9 @@
 - [Themes](https://github.com/mwaltman/TextSplit/wiki/Themes)
 
 #### Importing and Exporting:
-- [Importing overview](https://github.com/mwaltman/TextSplit/wiki/)
-- [Exporting overview](https://github.com/mwaltman/TextSplit/wiki/)
+- [Importing overview](https://github.com/mwaltman/TextSplit/wiki/Importing)
+- [Exporting overview](https://github.com/mwaltman/TextSplit/wiki/Exporting)
 
 #### Syncing:
-- [Introduction](https://github.com/mwaltman/TextSplit/wiki/)
-- [Sync settings](https://github.com/mwaltman/TextSplit/wiki/)
+- [Introduction](https://github.com/mwaltman/TextSplit/wiki/Syncing-introduction)
+- [Sync settings](https://github.com/mwaltman/TextSplit/wiki/Settings:-Syncing)
