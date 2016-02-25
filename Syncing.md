@@ -16,7 +16,3 @@ If syncing is enabled, TextSplit will automatically attempt to sync both files o
 
 - When the tst file is opened, a message box will pop up asking whether to immediately sync the tst file.
 - When the tst file is saved, a message box will pop up asking whether to also sync the txt file. A message box will not appear and syncing will be done automatically if 'Auto sync txt on save' is checked in sync settings.
-
-### Txt file location error
-
-If syncing is enabled and the tst file is opened, TextSplit will first check whether the synced txt file still exists at the path that is given in the sync settings. If this is not the case, then a 'Txt file location error' dialog will pop up and syncing will automatically be disabled.
