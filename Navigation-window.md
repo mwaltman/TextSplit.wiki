@@ -14,4 +14,4 @@ The navigation window is the main window that is used to control what happens in
 
 ### Tips
 
-- If you close the navigation window while one or more display windows are still opened, then TextSplit will attempt to reopen them automatically as soon as TextSplit is restarted.
+- If you close the navigation window while one or more display windows are still opened, then TextSplit will attempt to reopen them automatically whenever TextSplit is restarted.
