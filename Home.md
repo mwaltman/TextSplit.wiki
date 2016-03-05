@@ -37,3 +37,9 @@ This wiki provides an overview of the functionalities of TextSplit and can be us
   - Added several preset layout themes and users can create their own themes.
   - All keyboard shortcuts now also work when the focus is on the text editor.
 - v2.0:
+  - Added the functionality to sync with, export to, and import from txt files.
+  - Added an auto-updater so that new versions of TextSplit will be updated automatically.
+  - Improved the overall GUI.
+  - Added several new settings and Changed the location of certain settings in the application.
+  - Fixed some bugs in v1.7 where layout was not updated correctly and hotkeys weren't activated on startup.
+  - Created the Wiki to serve as a user manual.
