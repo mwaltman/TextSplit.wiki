@@ -26,3 +26,15 @@ This wiki provides an overview of the functionalities of TextSplit and can be us
 #### Syncing:
 - [Syncing overview](https://github.com/mwaltman/TextSplit/wiki/Syncing)
 - [Sync settings](https://github.com/mwaltman/TextSplit/wiki/Settings:-Syncing)
+
+### Changelog
+- v1.2: Fixed hotkey bugs.
+- v1.3: Added the ability to temporarily disable the global hotkeys.
+- v1.4: Margins between the text box and the sides of the window can be changed.
+- v1.5: Added the ability to open multiple .tst files in seperate windows.
+- v1.6: Fixed issues and improved GUI regarding navigation between multiple .tst files.
+- v1.7: 
+  - Added several preset layout themes and users can create their own themes.
+  - All keyboard shortcuts now also work when the focus is on the text editor.
+
+- v2.0:
