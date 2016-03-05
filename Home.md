@@ -36,5 +36,4 @@ This wiki provides an overview of the functionalities of TextSplit and can be us
 - v1.7: 
   - Added several preset layout themes and users can create their own themes.
   - All keyboard shortcuts now also work when the focus is on the text editor.
-
 - v2.0:
