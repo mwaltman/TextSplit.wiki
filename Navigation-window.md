@@ -20,7 +20,7 @@ The navigation window is the main window that is used to control what happens in
  - **Toggle editing**: this button enables or disables the ability to edit the slides. Disabling the ability to edit prevents accidentally altering the text.
  - **Toggle hotkeys**: this button enables or disables the global hotkeys. Disabling the hotkeys prevents you from navigating the slides while TextSplit is not in focus.
 - *Sync controls*:
- - Updated icon: this icon displays a green check mark if the contents of the slides and of the txt file are the same and a red cross if they are different. A red cross indicates that either the txt file or the tst file need to be synced.
+ - Updated icon: if syncing is enabled, this icon displays a green check mark if the contents of the tst file and of the txt file are the same and a red cross if they are different. A red cross indicates that either the txt file or the tst file need to be synced.
  - **Sync txt**: if syncing is enabled, this sets the contents of the txt file to that of the tst file.
  - **Sync tst**: if syncing is enabled, this sets the contents of the tst file to that of the txt file.
 
