@@ -4,7 +4,7 @@ A display window is used to display the contents of a single tst file.
 
 ### Window layout
 
-[DISPLAY WINDOW]
+![Display window](https://raw.github.com/mwaltman/TextSplit/master/Misc/Wiki/DisplayWindow.png)
 
 ### Multiple display windows
 
