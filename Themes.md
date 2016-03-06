@@ -4,4 +4,6 @@ All aspects of the layout settings can be saved as one theme. Saving themes is u
 
 You can save your layout in the navigation window by going to `Themes | Save layout as theme...` and then entering a valid theme name. Then you can apply or remove your theme by opening the dropdown menu of your custom theme and pressing `Apply` or `Remove`. Up to 10 custom themes can be stored.
 
-TextSplit also features several preset themes, such as the dark Midnight or the classic Notepad theme. Try them out now!
+TextSplit also features several preset themes, such as the dark Midnight or the classic Notepad theme. All themes are also accessible from the `Themes` menu item.
+
+![Themes](https://raw.github.com/mwaltman/TextSplit/master/Misc/Wiki/ThemesMenuItem.png)
