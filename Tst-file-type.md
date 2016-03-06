@@ -10,4 +10,4 @@ The following properties are stored in tst files:
 - Slide layout
 - Sync settings
 
-All other properties, such as hotkey settings, are stored as global settings.
+All other properties, such as hotkey settings and preferences, are stored as global settings.
