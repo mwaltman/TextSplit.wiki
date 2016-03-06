@@ -10,8 +10,6 @@ First go to `Edit | Sync Settings...`, then enable 'Sync with txt file' and conf
 
 After syncing is enabled, the Sync controls on the navigation window will also enabled. From here you have access to two buttons. **Sync tst** (on the left) will overwrite the contents of the tst file with that of the synced txt file. **Sync txt** (on the right), on the other hand, will overwrite the contents of the synced txt file with that of the tst file. Note that overwriting cannot be undone, so in both cases a message box will pop up asking whether you really want to overwrite the file.
 
-### Automatic syncing
+### Other sync options
 
-If syncing is enabled, TextSplit will automatically attempt to sync both files.
-
-- When the tst file is saved, a message box will pop up asking whether to also sync the txt file. A message box will not appear and syncing will be done automatically if 'Auto sync txt on save' is checked in sync settings.
+- If syncing is enabled, then whenever the tst file is saved, a message box will pop up asking whether to also sync the txt file. A message box will not appear if 'Auto sync txt on save' is checked in sync settings.
