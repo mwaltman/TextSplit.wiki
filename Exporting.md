@@ -45,7 +45,7 @@ You also enable *Display slide information*, you select *Above slide text* as po
 
 > &nbsp;
 
-Then if you press **OK**, the txt file will look like this:
+If you then press **OK**, the txt file will look like this:
 
 > Slide: 1 of 2
 
