@@ -6,4 +6,11 @@ Exporting the tst file is useful if you want to display your notes on a program 
 
 To export to a txt file, go to `File | Save as txt file...`. You will see the export options dialog as shown below.
 
-[EXPORT OPTIONS DIALOG]
+![Export options window](https://raw.github.com/mwaltman/TextSplit/master/Misc/Wiki/ExportOptionsWindow.png)
+
+- *Export txt file*:
+- *Slide delimiter*:
+- *Display slide information*:
+ - *Information text*:
+ - *Position*:
+- *Open txt file after export*:
