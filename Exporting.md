@@ -19,19 +19,19 @@ To export to a txt file, go to `File | Save as txt file...`. You will see the ex
 
 Say that you have a tst file with the following slides:
 
-Slide 1:
+> Slide 1:
 
-> Lorem ipsum dolor sit amet, 
+>> Lorem ipsum dolor sit amet, 
 
-> consectetur adipiscing elit, 
+>> consectetur adipiscing elit, 
 
-> sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+>> sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 
-Slide 2:
+> Slide 2:
 
-> Ut enim ad minim veniam, 
+>> Ut enim ad minim veniam, 
 
-> quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+>> quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
 
 Then you open the export options dialog and you set the delimiter text to:
 
