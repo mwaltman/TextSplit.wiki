@@ -41,7 +41,7 @@ Then you open the import settings dialog and you set the delimiter text to:
 
 > &nbsp;
 
-Then if you press **OK**, the tst file will contain the following slides:
+If you then press **OK**, the tst file will contain the following slides:
 
 > Slide 1:
 
