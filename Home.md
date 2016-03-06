@@ -14,6 +14,7 @@ This wiki provides an overview of the functionalities of TextSplit and can be us
 - [Display window](https://github.com/mwaltman/TextSplit/wiki/Display-window)
 - [Tst file type](https://github.com/mwaltman/TextSplit/wiki/Tst-file-type)
 - [Hotkey settings](https://github.com/mwaltman/TextSplit/wiki/Settings:-Hotkeys)
+- [Preference settings](https://github.com/mwaltman/TextSplit/wiki/Settings:-Preferences)
 
 #### Display:
 - [Layout settings](https://github.com/mwaltman/TextSplit/wiki/Settings:-Layout)
