@@ -11,7 +11,7 @@ To export to a txt file, go to `File | Save as txt file...`. You will see the ex
 - *Export txt file*: the file path to which the tst file will be exported. Press **Browse...** to select the directory and the file name of the txt file.
 - *Slide delimiter*: the delimiter that is used to separate slides in the txt file. The delimiter can consist of multiple lines.
 - *Display slide information*: enable this if you want to show a header (or footer) message above (or below) each slide. Enabling this will also enable the following controls.
- - *Information text*: the text that is placed in each slide. This text can consist of multiple lines. You can use the special string '$C$' to denote the current slide and '$T$' to denote the total number of slides in the info text.
+ - *Information text*: the text that is placed in each slide. This text can consist of multiple lines. You can use the special string $C$ to denote the current slide and $T$ to denote the total number of slides in the info text.
  - *Position*: sets the information text either above or below the slide text in the txt file when exporting.
 - *Open txt file after export*: enable this to immediately open the generated txt file after exporting is finished.
 
