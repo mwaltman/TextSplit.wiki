@@ -11,8 +11,8 @@ The navigation window is the main window that is used to control what happens in
  - **Slide navigation arrows**: these control which slide is currently visible. **>** and **<** go to the next and previous slide, and **>>** and **<<** go to the last and first slide.
  - **Slide index input window**: this displays the index of the currently visible slide and allows you to go to any slide by inputting the slide index.
 - *Create/remove slide controls*:
- - **Add After Slide**: adds an empty slide after the currently visible slide.
- - **Add Before Slide**: adds an empty slide before the currently visible slide.
+ - **Add Slide After**: adds an empty slide after the currently visible slide.
+ - **Add Slide Before**: adds an empty slide before the currently visible slide.
  - **Add Slide to Begin**: adds an empty slide before the first slide.
  - **Add Slide to End**: adds an empty slide after the last slide.
  - **Remove Slide**: removes the currently visible slide, if there is more than one slide.
