@@ -35,12 +35,15 @@ This wiki provides an overview of the functionalities of TextSplit and can be us
 - v1.5: Added the ability to open multiple .tst files in seperate windows.
 - v1.6: Fixed issues and improved GUI regarding navigation between multiple .tst files.
 - v1.7: 
-  - Added several preset layout themes and users can create their own themes.
-  - All keyboard shortcuts now also work when the focus is on the text editor.
+ - Added several preset layout themes and users can create their own themes.
+ - All keyboard shortcuts now also work when the focus is on the text editor.
 - v2.0:
-  - Added the functionality to sync with, export to, and import from txt files.
-  - Added an auto-updater so that new versions of TextSplit will be updated automatically.
-  - Improved the overall GUI.
-  - Added several new settings and Changed the location of certain settings in the application.
-  - Fixed some bugs in v1.7 where layout was not updated correctly and hotkeys weren't activated on startup.
-  - Created the Wiki to serve as a user manual.
+ - Added the functionality to sync with, export to, and import from txt files.
+ - Added an auto-updater so that new versions of TextSplit will be updated automatically.
+ - Improved the overall GUI.
+ - Added several new settings and Changed the location of certain settings in the application.
+ - Fixed some bugs in v1.7 where layout was not updated correctly and hotkeys weren't activated on startup.
+ - Created the Wiki to serve as a user manual.
+- v2.1:
+ - Improved user experience by removing unnecessary messageboxes and adding some small features.
+ - Improved the auto updater.
