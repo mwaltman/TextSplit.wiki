@@ -8,7 +8,7 @@ If edits to either files must show up in the other file, then syncing should be 
 
 First go to `Edit | Sync Settings...`, then enable '*Sync with txt file*' and configure the sync settings. See [Sync settings](https://github.com/mwaltman/TextSplit/wiki/Settings:-Syncing) for more information.
 
-After syncing is enabled, the sync controls on the navigation window will also enabled. From here you have access to two buttons. **Sync tst** (on the left) will overwrite the contents of the tst file with that of the synced txt file. **Sync txt** (on the right), on the other hand, will overwrite the contents of the synced txt file with that of the tst file. 
+After syncing is enabled, the sync controls on the navigation window will also be enabled. From here you have access to two buttons. **Sync tst** (on the right) will overwrite the contents of the tst file with that of the synced txt file. **Sync txt** (on the left), on the other hand, will overwrite the contents of the synced txt file with that of the tst file. 
 
 If syncing is enabled, then the txt file can be synced automatically when saving. This can be done by enabling '*Auto sync txt on save*' in sync settings.
 
