@@ -47,3 +47,6 @@ This wiki provides an overview of the functionalities of TextSplit and can be us
 - v2.1:
  - Improved user experience by removing unnecessary messageboxes and adding some small features.
  - Improved the auto updater.
+- v2.2:
+ - Added a logfile and changed several pop-up error messages to logfile entries.
+ - Changed the appearance of some buttons on the navigation window.
